@@ -1,8 +1,10 @@
 This module includes 3 main interfaces.
 
 1. Setup
-  Label Configuration
- Label Printing
+Label Configuration
+Label Printing
+
+
 
 
 ## Setup
