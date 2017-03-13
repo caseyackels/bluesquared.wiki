@@ -1,8 +1,9 @@
 This module includes 3 main interfaces.
 
-# Setup
-# Label Configuration
-# Label Printing
+1. Setup
+ Label Configuration
+ Label Printing
+
 
 ## Setup
 This is used for global application setup options.
